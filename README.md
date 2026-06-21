@@ -1,91 +1,86 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=280&section=header&text=Your%20Name&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20" />
+![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Dev%20Chauhan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20MCA%20Student&descAlignY=55&descSize=18)
 
-<a href="https://github.com/yourusername">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Scalable+Software+Systems;Engineering+AI%2FML+Products;Full+Stack+%7C+Cloud+%7C+DevOps;Open+to+Software+Engineering+Roles" alt="Typing SVG" />
+<a href="#">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN);Building+Scalable+Web+Applications;React.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Pursuing+MCA+%40+CHARUSAT" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-6D28D9?style=flat-square&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/CGPA-9.0%2F10-6D28D9?style=flat-square&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/📍-India-6D28D9?style=flat-square&labelColor=1a1a2e" />
+![MCA Student](https://img.shields.io/badge/MCA_Student-CHARUSAT-6D28D9?style=flat-square&logo=google-scholar&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Gujarat,_India-4C1D95?style=flat-square&logo=google-maps&logoColor=white)
 
-<br/><br/>
+<br/>
 
-<a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://linkedin.com/in/yourusername"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:youremail@gmail.com"><img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-4F46E5-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:officialdev84005@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](#)
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=yourusername&style=flat-square&color=6D28D9&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/yourusername?style=flat-square&color=6D28D9&labelColor=1a1a2e&logo=github" />
-<img src="https://img.shields.io/github/stars/yourusername?style=flat-square&color=6D28D9&labelColor=1a1a2e&logo=github&label=STARS" />
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=8b5cf6&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&color=7c3aed&label=Followers)
+![Stars](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=flat-square&color=6d28d9&label=Stars)
+
+> ⚠️ Replace `YOUR_GITHUB_USERNAME` and the `#` links above with your real GitHub username, LinkedIn URL, GitHub URL, and portfolio URL.
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧠 About Me
 
 ```yaml
-name: "Your Name"
-role: "Software Engineer | AI/ML Engineer | Full Stack Developer"
-focus:
-  - Designing and shipping production-grade distributed systems
-  - Building ML-driven products from research to deployment
-  - End-to-end full stack engineering across web and cloud
-philosophy: "Engineering software that scales, performs, and ships."
+name: "Dev Chauhan"
+role: "Full Stack Developer (MERN)"
+education: "Master of Computer Applications (MCA) — CHARUSAT, Gujarat"
+focus: "Building end-to-end web applications with secure, scalable architecture"
+currently_exploring: "Python & Machine Learning concepts in real-world projects"
 ```
 
-I'm a software engineer with a strong foundation in **systems design, artificial intelligence, and full stack product engineering**. I specialize in architecting scalable backend systems, building intelligent ML/AI pipelines, and delivering polished end-to-end products with a product engineering mindset focused on performance, reliability, and user impact.
+I'm a full-stack developer with hands-on experience building end-to-end web applications using the **MERN stack** (MongoDB, Express.js, React.js, Node.js). I focus on designing RESTful APIs, implementing secure authentication, and delivering responsive, user-friendly interfaces.
 
-I enjoy working across the stack — from designing distributed backend architectures and optimizing database performance, to fine-tuning ML models and shipping clean, responsive frontend experiences.
+I'm currently pursuing my **Master of Computer Applications (MCA)** at CHARUSAT, Gujarat, while applying **Python** and **machine learning** concepts to real-world projects.
 
 ### 🎯 Open To
-
-- Software Engineering (Backend / Full Stack)
-- AI/ML Engineering Roles
-- Open Source Collaboration
-- High-Impact Internships & Full-Time Opportunities
+- Full-Stack Developer roles (MERN)
+- Backend / API Engineering roles
+- Internship / entry-level Software Engineering opportunities
+- Collaborative open-source projects
 
 ---
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,go" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mongodb,redis,mysql" />
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-**Cloud, DevOps & Tooling**
+**Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,githubactions,linux,nginx" />
-
----
-
-## 🤖 AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| Machine Learning | ⭐⭐⭐⭐⭐ | Supervised/unsupervised learning, model evaluation, feature engineering |
-| Deep Learning | ⭐⭐⭐⭐ | CNNs, RNNs, Transformers using PyTorch & TensorFlow |
-| NLP | ⭐⭐⭐⭐ | Text classification, embeddings, LLM fine-tuning, RAG pipelines |
-| Computer Vision | ⭐⭐⭐ | Image classification, object detection (YOLO, OpenCV) |
-| MLOps | ⭐⭐⭐⭐ | Model deployment, CI/CD for ML, experiment tracking (MLflow) |
-| Generative AI | ⭐⭐⭐⭐ | LLM integration, prompt engineering, vector databases |
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visual-studio&logoColor=white)
 
 </div>
 
@@ -94,138 +89,87 @@ I enjoy working across the stack — from designing distributed backend architec
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🔹 Project One — Distributed Real-Time Analytics Platform</b></summary>
+<summary><b>🛒 E-Commerce Web Application (2025)</b></summary>
 <br/>
 
-A horizontally scalable real-time analytics platform processing high-throughput event streams with sub-second latency, designed for enterprise-grade observability.
+Designed and developed a full-stack e-commerce platform enabling end-to-end product browsing and online purchasing.
 
 | Category | Details |
 |---|---|
-| **Stack** | Go, Kafka, Redis, PostgreSQL, Docker, Kubernetes |
-| **Scale** | 1M+ events/min, multi-region deployment |
-| **Performance** | P99 latency < 120ms |
-| **Security** | OAuth2, JWT, role-based access control |
-| **Impact** | Reduced reporting latency by 85% across internal teams |
-| **Repository** | [github.com/yourusername/project-one](https://github.com/yourusername) |
+| **Stack** | React.js, Node.js, Express.js, MongoDB, REST APIs |
+| **Core Features** | Authentication, product listings, checkout flow |
+| **Data Layer** | Scalable MongoDB schema for products, users, and orders |
+| **Architecture** | RESTful APIs for efficient frontend-backend communication |
+| **Repository** | `#` *(add your repo link)* |
 
-Engineered the ingestion pipeline using Kafka partitioned topics with consumer groups for horizontal scalability, implemented Redis-backed caching to minimize database load, and containerized the entire system with Kubernetes for zero-downtime rolling deployments.
+Built RESTful APIs with Node.js and Express.js to handle authentication, product listings, and checkout, ensuring efficient frontend-backend communication. Architected a scalable MongoDB schema to manage product, user, and order data, supporting secure cart and checkout workflows.
 
 </details>
 
 <details>
-<summary><b>🔹 Project Two — AI-Powered Document Intelligence Engine</b></summary>
+<summary><b>🍔 Food Ordering Application (2026)</b></summary>
 <br/>
 
-An LLM-powered document understanding system enabling semantic search, summarization, and structured extraction across unstructured enterprise documents.
+Developed a full-stack food ordering platform allowing users to browse restaurants and place orders in real time.
 
 | Category | Details |
 |---|---|
-| **Stack** | Python, FastAPI, LangChain, Pinecone, OpenAI API, React |
-| **Scale** | 500K+ documents indexed |
-| **Performance** | Query response time < 800ms |
-| **Security** | Encrypted storage, tenant data isolation |
-| **Impact** | Cut manual document review time by 70% |
-| **Repository** | [github.com/yourusername/project-two](https://github.com/yourusername) |
+| **Stack** | React.js, Node.js, Express.js, MongoDB, REST APIs |
+| **Core Features** | Real-time ordering, menu management, order tracking |
+| **Auth** | User authentication system |
+| **UI/UX** | Responsive React.js interface across devices |
+| **Repository** | `#` *(add your repo link)* |
 
-Built a RAG pipeline combining vector similarity search with contextual re-ranking, designed a multi-tenant FastAPI backend with isolated data boundaries, and shipped a responsive React dashboard for end users.
+Designed REST APIs with Node.js and Express.js to support menu management, order tracking, and user authentication. Built a responsive React.js UI, improving usability and consistency of the ordering experience across devices.
 
 </details>
 
 <details>
-<summary><b>🔹 Project Three — Full Stack E-Commerce Microservices Suite</b></summary>
+<summary><b>📸 Sunny Studio — Photography Booking Platform (Ongoing)</b></summary>
 <br/>
 
-A production-ready microservices-based e-commerce platform with independent services for catalog, orders, payments, and inventory.
+Building a photography studio management and booking platform serving both photographers and clients.
 
 | Category | Details |
 |---|---|
-| **Stack** | Node.js, Express, Next.js, MongoDB, Stripe, Docker |
-| **Scale** | 10K+ concurrent users supported |
-| **Performance** | 99.95% uptime SLA |
-| **Security** | PCI-compliant payment flow, rate limiting |
-| **Impact** | Powered $250K+ in processed transactions |
-| **Repository** | [github.com/yourusername/project-three](https://github.com/yourusername) |
+| **Stack** | Python, React.js, Face Recognition |
+| **Core Features** | Studio session scheduling, event & photo shoot booking |
+| **AI/ML Component** | Python-based face recognition module for client check-in |
+| **Status** | In active development |
+| **Repository** | `#` *(add your repo link)* |
 
-Decomposed the monolith into independently deployable microservices communicating via REST and message queues, integrated Stripe for secure payment processing, and implemented API gateway-level rate limiting and request validation.
+Developing an online booking system for photo shoots, event photography, and studio session scheduling, along with a Python-based face recognition module for automated client identification at check-in.
 
 </details>
 
 ---
 
-## 💼 Experience
+## 🎓 Education
 
-### Software Engineer Intern
-**Company Name** · *Jun 2025 — Aug 2025*
-
-Worked within the backend platform team to design and ship core services supporting high-traffic production workloads.
-
-- Designed and implemented RESTful microservices handling 100K+ daily requests
-- Optimized database queries, reducing average response time by 40%
-- Collaborated with cross-functional teams to ship features in an agile environment
-- Wrote comprehensive unit and integration tests improving code coverage to 90%+
-
-`Python` `FastAPI` `PostgreSQL` `Docker` `AWS` `Git`
-
-### Machine Learning Intern
-**Company Name** · *Jan 2025 — Apr 2025*
-
-Built and deployed ML models for production use cases within the data science team.
-
-- Developed classification models improving prediction accuracy by 15%
-- Built data pipelines for automated feature engineering and model retraining
-- Deployed models to production using containerized inference services
-
-`Python` `PyTorch` `Scikit-learn` `MLflow` `Docker`
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| 🥇 Hackathon Winner | National-level hackathon, 500+ teams |
-| 🌟 Open Source Contributor | Merged PRs across multiple OSS repositories |
-| 📜 Research Publication | Co-authored paper at peer-reviewed conference |
-| 🎓 Academic Excellence | Top 5% of graduating cohort |
-
-</div>
+| Institution | Degree | Score | Status |
+|---|---|---|---|
+| CHARUSAT, Gujarat | Master of Computer Applications (MCA) | CGPA 6.92 (Sem 1 & 2) | Expected 2027 |
+| Sardar Patel University, Gujarat | Bachelor of Computer Applications (BCA) | CGPA 7.03 | Completed April 2025 |
 
 ---
 
 ## 📜 Certifications
 
-**AWS**
-
-<img src="https://img.shields.io/badge/AWS%20Certified%20Solutions%20Architect-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS%20Certified%20Developer-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-
-**Oracle**
-
-<img src="https://img.shields.io/badge/Oracle%20Certified%20Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-
-**NPTEL**
-
-<img src="https://img.shields.io/badge/NPTEL-Machine%20Learning-6D28D9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NPTEL-Cloud%20Computing-6D28D9?style=for-the-badge" />
-
-**Cisco**
-
-<img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-
----
-
-## 💻 Coding Profiles
-
 <div align="center">
 
-<a href="https://leetcode.com/yourusername"><img src="https://img.shields.io/badge/LeetCode-700%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-<a href="https://geeksforgeeks.org/user/yourusername"><img src="https://img.shields.io/badge/GeeksforGeeks-Active-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
-<a href="https://hackerrank.com/yourusername"><img src="https://img.shields.io/badge/HackerRank-5%20Star-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-<a href="https://codechef.com/users/yourusername"><img src="https://img.shields.io/badge/CodeChef-4%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+**Coursera**
+
+![Python Data Structures](https://img.shields.io/badge/Python_Data_Structures-University_of_Michigan-0066CC?style=flat-square&logo=coursera&logoColor=white)
+![Git and GitHub](https://img.shields.io/badge/Git_%26_GitHub-IBM-052FAD?style=flat-square&logo=coursera&logoColor=white)
+![MongoDB](https://img.shields.io/badge/Intro_to_MongoDB-MongoDB_Inc.-47A248?style=flat-square&logo=coursera&logoColor=white)
 
 </div>
+
+| Certification | Provider | Date |
+|---|---|---|
+| Python Data Structures | University of Michigan (Coursera) | February 2026 |
+| Getting Started with Git and GitHub | IBM (Coursera) | October 2025 |
+| Introduction to MongoDB | MongoDB Inc. (Coursera) | November 2025 |
 
 ---
 
@@ -233,22 +177,21 @@ Built and deployed ML models for production use cases within the data science te
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9)
 
-<br/>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" width="49%" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9)
 
 </div>
 
 ---
 
-## 🏅 GitHub Trophies
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=yourusername&theme=darkhub&no-frame=true&row=1&column=7&margin-w=8" />
+![Trophies](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&row=1&column=6&margin-w=10)
 
 </div>
 
@@ -258,7 +201,7 @@ Built and deployed ML models for production use cases within the data science te
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=8B5CF6&point=ffffff" width="95%" />
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9)
 
 </div>
 
@@ -268,9 +211,11 @@ Built and deployed ML models for production use cases within the data science te
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yourusername/yourusername/output/github-contribution-grid-snake-dark.svg" width="95%" />
+![Snake animation](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)
 
 </div>
+
+> ℹ️ The snake animation requires a one-time GitHub Actions setup in your profile repo (`platane/snk`).
 
 ---
 
@@ -278,22 +223,19 @@ Built and deployed ML models for production use cases within the data science te
 
 ```yaml
 learning:
-  - Advanced distributed systems design
-  - Large Language Model fine-tuning & deployment
-  - Cloud-native architecture patterns
+  - Machine Learning fundamentals with Python
+  - Advanced MERN stack architecture patterns
 
 building:
-  - AI-powered developer productivity tools
-  - Scalable backend platforms with Go & Kubernetes
+  - Sunny Studio (Photography Booking Platform with Face Recognition)
 
 exploring:
-  - Vector databases and retrieval-augmented generation
-  - Edge computing and serverless architectures
+  - Applying ML concepts to full-stack projects
+  - Scalable backend system design
 
 open_to:
-  - Software Engineering roles
-  - AI/ML Engineering collaborations
-  - Open source contributions
+  - Full-Stack Developer (MERN) roles
+  - Internship / entry-level Software Engineering opportunities
 ```
 
 ---
@@ -302,10 +244,10 @@ open_to:
 
 <div align="center">
 
-<a href="mailto:youremail@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/yourusername"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+[![Gmail](https://img.shields.io/badge/Gmail-officialdev84005%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:officialdev84005@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
 </div>
 
@@ -313,8 +255,8 @@ open_to:
 
 <div align="center">
 
-*"Code is the bridge between imagination and impact."*
+*"Building one clean commit at a time."*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=150&section=footer" />
+![Footer Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer)
 
 </div>
